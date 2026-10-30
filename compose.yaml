@@ -25,4 +25,4 @@ services:
         condition: service_healthy
 
 volumes:
-  pgdata:docker compose up -d --build
+  pgdata:
