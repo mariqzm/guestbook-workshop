@@ -1,0 +1,4 @@
+services:
+  app:
+    build: !reset null
+    image: ghcr.io/mariqzm/guestbook-workshop:${APP_VERSION:-v1.0.0}
