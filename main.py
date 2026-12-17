@@ -3,8 +3,8 @@ from contextlib import asynccontextmanager
 import psycopg
 from fastapi import FastAPI
 from pydantic import BaseModel
-from config import settings
 
+from config import settings
 
 GREETING = "Добро пожаловать в гостевую книгу!"
 
